@@ -1443,7 +1443,6 @@ impl SoccerTacticalLearningSummary {
     pub fn merge(&mut self, other: &Self) {
         let attack_count = self.attack_transitions;
         let defense_count = self.defense_transitions;
-        let shape_count = self.shape_transitions;
 
         self.mean_attack_team_width_yards = weighted_mean(
             self.mean_attack_team_width_yards,

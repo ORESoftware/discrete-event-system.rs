@@ -4,7 +4,7 @@ version = "0.0.2"
 edition = "2021"
 description = "Library/SDK for modeling, simulating, solving, and rendering discrete, continuous, and mixed systems (Rust port of the TypeScript des-engine)."
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/ores/discrete-event-system.rs"
+repository = "https://github.com/ORESoftware/discrete-event-system.rs"
 keywords = ["simulation", "discrete-event", "control-systems", "mdp", "solver"]
 categories = ["simulation", "science", "mathematics"]
 
